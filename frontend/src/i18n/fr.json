@@ -542,7 +542,7 @@
     "seeMetierProjects": "Voir les projets {{metier}}",
     "seeProjects": "Voir mes projets",
     "whatIDoEyebrow": "Ce que je fais",
-    "whatIDo": "Trois métiers, un même fil : la donnée",
+    "whatIDo": "De la donnée à l'application : ce que je sais faire",
     "featuredEyebrow": "Projets phares",
     "fullTimeline": "Tout le parcours"
   },
@@ -623,7 +623,11 @@
     "usedInProject": "utilisée",
     "learning": "En cours",
     "progressLabel": "Avancement",
-    "steps": ["Cours suivi", "Exercices", "Projet prévu"],
+    "steps": [
+      "Cours suivi",
+      "Exercices",
+      "Projet prévu"
+    ],
     "matrixEyebrow": "Vue d'ensemble",
     "matrixTitle": "Quelle compétence, dans quel projet",
     "matrixHint": "Survolez une ligne ou une colonne pour suivre une compétence ou un projet. Cliquez sur un projet pour ouvrir sa fiche.",
@@ -712,7 +716,7 @@
     "projects_other": "{{count}} projets",
     "skills": "compétences prouvées",
     "challenges": "challenges et hackathons",
-    "metiers": "métiers visés",
+    "metiers": "domaines d'expertise",
     "publishedProjects": "projets publiés"
   }
 }

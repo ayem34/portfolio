@@ -542,7 +542,7 @@
     "seeMetierProjects": "See the {{metier}} projects",
     "seeProjects": "See my projects",
     "whatIDoEyebrow": "What I do",
-    "whatIDo": "Three roles, one common thread: data",
+    "whatIDo": "From data to application: what I can do",
     "featuredEyebrow": "Featured",
     "fullTimeline": "Full background"
   },
@@ -623,7 +623,11 @@
     "usedInProject": "used",
     "learning": "Learning",
     "progressLabel": "Progress",
-    "steps": ["Course taken", "Exercises", "Project planned"],
+    "steps": [
+      "Course taken",
+      "Exercises",
+      "Project planned"
+    ],
     "matrixEyebrow": "Overview",
     "matrixTitle": "Which skill, in which project",
     "matrixHint": "Hover a row or a column to follow a skill or a project. Click a project to open it.",
@@ -712,7 +716,7 @@
     "projects_other": "{{count}} projects",
     "skills": "proven skills",
     "challenges": "challenges and hackathons",
-    "metiers": "target roles",
+    "metiers": "areas of expertise",
     "publishedProjects": "published projects"
   }
 }
